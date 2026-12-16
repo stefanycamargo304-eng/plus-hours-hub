@@ -1,0 +1,12 @@
+# +NR Hours Hub
+Solução para a Plus Natural Resources (+NR)
+
+## O Problema
+Em projetos de engenharia, gestores não sabem quem está sobrecarregado e quantas horas já foram gastas vs orçado.
+
+## A Solução
+Dashboard que mostra horas gastas por projeto, alocação da equipe com alerta de sobrecarga e lançamento de horas.
+
+## Como rodar
+pip install -r requirements.txt
+python app.py
