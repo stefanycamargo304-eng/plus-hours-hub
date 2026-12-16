@@ -30,4 +30,4 @@ button{background:#6d28d9;color:white;border:0;padding:12px;width:100%;border-ra
 </html>"""
 @app.route("/", methods=["GET", "POST"])
 def index(): return render_template_string(HTML, msg="")
-app.run(debug=True)
+import os; port = int(os.environ.get("PORT", 5000)); app.run(host="0.0.0.0", port=port)
