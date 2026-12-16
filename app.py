@@ -43,15 +43,15 @@ button{background:#6d28d9;color:white;border:0;padding:12px;width:100%;border-ra
 
 @app.route("/", methods=["GET", "POST"])
 def index():
-msg = ""
-if request.method == "POST":
-data = request.form.get("data")
-horas = request.form.get("horas")
-obs = request.form.get("obs")
-registros.append({"data": data, "horas": horas, "obs": obs})
-msg = "Salvo com sucesso!"
-total = sum(float(r["horas"]) for r in registros if r["horas"])
-return render_template_string(HTML, msg=msg, registros=registros, total=total)
+    msg = ""
+    if request.method == "POST":
+        data = request.form.get("data")
+        horas = request.form.get("horas")
+        obs = request.form.get("obs")
+        registros.append({"data": data, "horas": horas, "obs": obs})
+        msg = "Salvo com sucesso!"
+    total = sum(float(r["horas"]) for r in registros if r["horas"])
+    return render_template_string(HTML, msg=msg, registros=registros, total=total)
 
 port = int(os.environ.get("PORT", 5000))
 app.run(host="0.0.0.0", port=port)
