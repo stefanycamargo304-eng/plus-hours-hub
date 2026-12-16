@@ -8,6 +8,10 @@ Em projetos de engenharia, gestores não sabem quem está sobrecarregado e quant
 Dashboard que mostra horas gastas por projeto, alocação da equipe com alerta de sobrecarga e lançamento de horas.
 
 ## Como rodar
+```bash
+
 pip install -r requirements.txt
 python app.py
-Site no ar:https://plus-hours-hub-1.onrender.com
+"""
+
+Site no ar: https://plus-hours-hub-1.onrender.com
